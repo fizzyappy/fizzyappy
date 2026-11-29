@@ -27,10 +27,19 @@
   },
   "sky": {
     "phase": "day",
-    "weather": "smog",
-    "temp": 13
+    "weather": "clear"
   },
   "repos": [
+    {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-11-29T01:59:03Z",
+      "fork": false,
+      "topics": []
+    },
     {
       "name": "laundry-handover",
       "description": null,
@@ -38,16 +47,6 @@
       "homepage": "https://laundry-handover.vercel.app",
       "html_url": "https://github.com/fizzyappy/laundry-handover",
       "pushed_at": "2026-11-28T23:17:38Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-11-28T20:52:42Z",
       "fork": false,
       "topics": []
     },
