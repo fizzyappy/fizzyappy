@@ -27,17 +27,28 @@
     "url": "https://github.com/fizzyappy/laundry-handover"
   },
   "sky": {
-    "phase": "night",
-    "weather": "clear"
+    "phase": "day",
+    "weather": "smog",
+    "temp": 13
   },
   "repos": [
+    {
+      "name": "Finn",
+      "description": null,
+      "language": "Python",
+      "homepage": "https://finn-henna.vercel.app",
+      "html_url": "https://github.com/fizzyappy/Finn",
+      "pushed_at": "2026-12-01T00:06:41Z",
+      "fork": false,
+      "topics": []
+    },
     {
       "name": "fizzyappy",
       "description": null,
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-11-30T11:28:33Z",
+      "pushed_at": "2026-11-30T13:45:08Z",
       "fork": false,
       "topics": []
     },
@@ -48,16 +59,6 @@
       "homepage": "https://laundry-handover.vercel.app",
       "html_url": "https://github.com/fizzyappy/laundry-handover",
       "pushed_at": "2026-11-28T23:17:38Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "Finn",
-      "description": null,
-      "language": "Python",
-      "homepage": "https://finn-henna.vercel.app",
-      "html_url": "https://github.com/fizzyappy/Finn",
-      "pushed_at": "2026-11-27T20:00:02Z",
       "fork": false,
       "topics": []
     },
