@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "total": 177,
   "days": {
     "2026-01-08": 3,
@@ -21,10 +21,10 @@
     "2026-11-28": 14
   },
   "latest_repo": {
-    "name": "laundry-handover",
-    "language": "JavaScript",
-    "pushed_at": "2026-11-28T23:17:38Z",
-    "url": "https://github.com/fizzyappy/laundry-handover"
+    "name": "Finn",
+    "language": "Python",
+    "pushed_at": "2026-12-01T00:06:41Z",
+    "url": "https://github.com/fizzyappy/Finn"
   },
   "sky": {
     "phase": "night",
@@ -38,7 +38,7 @@
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-01T01:51:01Z",
+      "pushed_at": "2026-12-01T19:07:16Z",
       "fork": false,
       "topics": []
     },
