@@ -28,10 +28,20 @@
   },
   "sky": {
     "phase": "day",
-    "weather": "smog",
-    "temp": 13
+    "weather": "clear",
+    "temp": 22
   },
   "repos": [
+    {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-05T01:44:41Z",
+      "fork": false,
+      "topics": []
+    },
     {
       "name": "Finn",
       "description": null,
@@ -39,16 +49,6 @@
       "homepage": "https://finn-henna.vercel.app",
       "html_url": "https://github.com/fizzyappy/Finn",
       "pushed_at": "2026-12-04T19:45:10Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-04T18:59:27Z",
       "fork": false,
       "topics": []
     },
