@@ -44,3 +44,8 @@ Every push to `lab/config.json`, `scripts/` or `art/` rebuilds the profile autom
 - Add descriptions + website links to Finn and Elementary; rename `Saathi-` → `Saathi`.
 - Settings → Public profile → turn on **Include private contributions** if you commit to private repos
   (the dish then counts them too).
+
+### If a koi doesn't show up
+- Open the repo's **Actions** tab and look for an **inoculate** run for your issue. A red ❌ there shows the error.
+- The issue title must contain `release:`, `inoculate:` or `feed the koi`. Other issues are ignored on purpose.
+- Check step 3 again: workflow permissions must be **Read and write**, or the robot can't commit the new pond.
