@@ -1,2 +1,8 @@
-preview.html
+# Python (scripts/lab.py)
 __pycache__/
+*.pyc
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
