@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=98adb441"><img src="assets/brewing-dark.svg?v=0511f269" alt="currently brewing" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=1696ff86"><img src="assets/brewing-dark.svg?v=fc32e9bf" alt="currently brewing" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@
 </p>
 
 <p align="center">
-<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=7fb51285"><img src="assets/dish-dark.svg?v=acdc1935" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
+<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=2a08c416"><img src="assets/dish-dark.svg?v=7cb4a89f" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
 </p>
 
 <h3 align="center" id="the-living-culture">🧫 or drop a microbe into my petri dish</h3>

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "total": 177,
+  "updated": "2026-12-10",
+  "total": 185,
   "days": {
     "2026-01-08": 3,
     "2026-01-27": 6,
@@ -18,13 +18,15 @@
     "2026-11-15": 82,
     "2026-11-26": 1,
     "2026-11-27": 26,
-    "2026-11-28": 14
+    "2026-11-28": 14,
+    "2026-12-09": 5,
+    "2026-12-10": 3
   },
   "latest_repo": {
-    "name": "Finn",
-    "language": "Python",
-    "pushed_at": "2026-12-08T22:24:05Z",
-    "url": "https://github.com/fizzyappy/Finn"
+    "name": "fizzyappy.github.io",
+    "language": "JavaScript",
+    "pushed_at": "2026-12-10T13:12:57Z",
+    "url": "https://github.com/fizzyappy/fizzyappy.github.io"
   },
   "sky": {
     "phase": "night",
@@ -33,22 +35,22 @@
   },
   "repos": [
     {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-10T17:58:58Z",
+      "fork": false,
+      "topics": []
+    },
+    {
       "name": "fizzyappy.github.io",
       "description": "Portfolio Website",
       "language": "JavaScript",
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/fizzyappy.github.io",
       "pushed_at": "2026-12-10T13:12:57Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-10T02:54:39Z",
       "fork": false,
       "topics": []
     },
