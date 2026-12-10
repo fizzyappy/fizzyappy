@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=91718886"><img src="assets/hero-dark.svg?v=4c8057f8" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=ead30e1c"><img src="assets/hero-dark.svg?v=18c7a599" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
 </p>
 
 <h3 align="center">🎏 release a koi into my pond</h3>
@@ -48,7 +48,8 @@
 <a href="https://github.com/fizzyappy"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-quant-light.svg?v=9f192f07"><img src="assets/card-quant-dark.svg?v=00c08f72" alt="GS Quant Hackathon: Goldman Sachs Quant Hackathon: ETF proxy models for NAV, risk and hedging." width="49%"></picture></a>
 </p>
 <p align="center">
-<a href="https://laundry-handover.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-repo-laundry-handover-light.svg?v=4dbd22c5"><img src="assets/card-repo-laundry-handover-dark.svg?v=fcac7ed6" alt="laundry handover: A new experiment, fresh out of the incubator." width="49%"></picture></a>
+<a href="https://github.com/fizzyappy/fizzyappy.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-repo-fizzyappy-github-io-light.svg?v=2cac3cff"><img src="assets/card-repo-fizzyappy-github-io-dark.svg?v=bacccbe4" alt="fizzyappy.github.io: Portfolio Website" width="49%"></picture></a>
+<a href="https://laundry-handover.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-repo-laundry-handover-light.svg?v=91dc6b86"><img src="assets/card-repo-laundry-handover-dark.svg?v=eec62169" alt="laundry handover: A new experiment, fresh out of the incubator." width="49%"></picture></a>
 </p>
 
 <p align="center">
