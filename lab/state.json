@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "total": 185,
   "days": {
     "2026-01-08": 3,
@@ -23,17 +23,27 @@
     "2026-12-10": 3
   },
   "latest_repo": {
-    "name": "fizzyappy.github.io",
-    "language": "JavaScript",
-    "pushed_at": "2026-12-10T13:12:57Z",
-    "url": "https://github.com/fizzyappy/fizzyappy.github.io"
+    "name": "Finn",
+    "language": "Python",
+    "pushed_at": "2026-12-11T04:25:10Z",
+    "url": "https://github.com/fizzyappy/Finn"
   },
   "sky": {
-    "phase": "day",
-    "weather": "clear",
-    "temp": 24
+    "phase": "night",
+    "weather": "rain",
+    "temp": 17
   },
   "repos": [
+    {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-11T09:09:01Z",
+      "fork": false,
+      "topics": []
+    },
     {
       "name": "Finn",
       "description": null,
@@ -41,16 +51,6 @@
       "homepage": "https://finn-henna.vercel.app",
       "html_url": "https://github.com/fizzyappy/Finn",
       "pushed_at": "2026-12-11T04:25:10Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-10T18:17:09Z",
       "fork": false,
       "topics": []
     },
