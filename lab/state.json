@@ -35,22 +35,22 @@
   },
   "repos": [
     {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-12T18:18:34Z",
+      "fork": false,
+      "topics": []
+    },
+    {
       "name": "Finn",
       "description": null,
       "language": "Python",
       "homepage": "https://finn-henna.vercel.app",
       "html_url": "https://github.com/fizzyappy/Finn",
       "pushed_at": "2026-12-12T04:11:25Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-12T03:16:27Z",
       "fork": false,
       "topics": []
     },
