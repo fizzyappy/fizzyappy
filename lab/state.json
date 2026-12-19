@@ -30,9 +30,9 @@
     "url": "https://github.com/fizzyappy/Finn"
   },
   "sky": {
-    "phase": "dusk",
+    "phase": "night",
     "weather": "clear",
-    "temp": 17
+    "temp": 14
   },
   "repos": [
     {
@@ -41,7 +41,7 @@
       "language": "Python",
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-19T09:16:31Z",
+      "pushed_at": "2026-12-19T11:58:20Z",
       "fork": false,
       "topics": []
     },
