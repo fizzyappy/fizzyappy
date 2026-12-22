@@ -29,11 +29,21 @@
     "url": "https://github.com/fizzyappy/Finn"
   },
   "sky": {
-    "phase": "night",
-    "weather": "smog",
-    "temp": 12
+    "phase": "day",
+    "weather": "fog",
+    "temp": 15
   },
   "repos": [
+    {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-21T22:32:46Z",
+      "fork": false,
+      "topics": []
+    },
     {
       "name": "Finn",
       "description": null,
@@ -51,16 +61,6 @@
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/fizzyappy.github.io",
       "pushed_at": "2026-12-21T15:41:33Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-21T14:58:01Z",
       "fork": false,
       "topics": []
     },
