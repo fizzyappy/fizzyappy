@@ -31,26 +31,26 @@
   "sky": {
     "phase": "night",
     "weather": "smog",
-    "temp": 17
+    "temp": 14
   },
   "repos": [
-    {
-      "name": "fizzyappy",
-      "description": null,
-      "language": "Python",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/fizzyappy",
-      "pushed_at": "2026-12-23T10:06:32Z",
-      "fork": false,
-      "topics": []
-    },
     {
       "name": "Finn",
       "description": null,
       "language": "Python",
       "homepage": "https://finn-henna.vercel.app",
       "html_url": "https://github.com/fizzyappy/Finn",
-      "pushed_at": "2026-12-22T17:59:48Z",
+      "pushed_at": "2026-12-23T17:56:32Z",
+      "fork": false,
+      "topics": []
+    },
+    {
+      "name": "fizzyappy",
+      "description": null,
+      "language": "Python",
+      "homepage": null,
+      "html_url": "https://github.com/fizzyappy/fizzyappy",
+      "pushed_at": "2026-12-23T15:44:02Z",
       "fork": false,
       "topics": []
     },
@@ -81,16 +81,6 @@
       "homepage": null,
       "html_url": "https://github.com/fizzyappy/Human-Ink-Flipkart",
       "pushed_at": "2026-11-09T12:32:02Z",
-      "fork": false,
-      "topics": []
-    },
-    {
-      "name": "Sonakshi-Sanyal-Website",
-      "description": null,
-      "language": "JavaScript",
-      "homepage": null,
-      "html_url": "https://github.com/fizzyappy/Sonakshi-Sanyal-Website",
-      "pushed_at": "2026-07-18T08:14:52Z",
       "fork": false,
       "topics": []
     },
