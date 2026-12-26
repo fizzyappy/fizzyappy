@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=98adb441"><img src="assets/brewing-dark.svg?v=0511f269" alt="currently brewing" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=83ee1b4b"><img src="assets/brewing-dark.svg?v=ba49eba1" alt="currently brewing" width="100%"></picture>
 </p>
 
 <p align="center">
