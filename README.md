@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=55db2dd1"><img src="assets/hero-dark.svg?v=0c4096e3" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=af90f617"><img src="assets/hero-dark.svg?v=372b6afd" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
 </p>
 
 <h3 align="center">🎏 release a koi into my pond</h3>
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=614de31b"><img src="assets/brewing-dark.svg?v=619521ca" alt="currently brewing" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/brewing-light.svg?v=509d6c98"><img src="assets/brewing-dark.svg?v=48f91630" alt="currently brewing" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@
 </p>
 
 <p align="center">
-<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=0acf528e"><img src="assets/dish-dark.svg?v=0bc697ba" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
+<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=854899f4"><img src="assets/dish-dark.svg?v=d4d60651" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
 </p>
 
 <h3 align="center" id="the-living-culture">🧫 or drop a microbe into my petri dish</h3>
