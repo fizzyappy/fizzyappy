@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=0f16db7e"><img src="assets/hero-dark.svg?v=d86e6eb9" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=6fe2614a"><img src="assets/hero-dark.svg?v=da37eefc" alt="Aparna Trivedi: builder, biochemical engineer, digital artist, typical ML nerd, professional overthinker" width="100%"></picture>
 </p>
 
 <h3 align="center">🎏 release a koi into my pond</h3>
@@ -57,7 +57,7 @@
 </p>
 
 <p align="center">
-<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=90628876"><img src="assets/dish-dark.svg?v=5ddebea7" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
+<a href="#the-living-culture"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dish-light.svg?v=7af1b97a"><img src="assets/dish-dark.svg?v=b16fd286" alt="a live petri dish: one colony per day of commits, plus visitor colonies" width="100%"></picture></a>
 </p>
 
 <h3 align="center" id="the-living-culture">🧫 or drop a microbe into my petri dish</h3>
@@ -85,6 +85,6 @@
 </details>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=e42b3747"><img src="assets/footer-dark.svg?v=8193c34a" alt="thanks for visiting the lab" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=0dad5d7f"><img src="assets/footer-dark.svg?v=aa3c0e28" alt="thanks for visiting the lab" width="100%"></picture>
 </p>
 
